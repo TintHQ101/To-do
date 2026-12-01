@@ -1,6 +1,7 @@
 import { view, progress, staleIds, newTask } from './logic.js';
 import { LocalStore, initFirebase } from './store.js';
 import { firebaseConfig } from './firebase-config.js';
+import { installPullToRefresh } from './pull-refresh.js';
 
 const $ = (id) => document.getElementById(id);
 const root = document.documentElement;
@@ -291,3 +292,5 @@ function celebrate() {
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
+
+installPullToRefresh();

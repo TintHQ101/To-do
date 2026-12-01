@@ -11,6 +11,7 @@ A very simple to-do web app for iPhone/iPad, added to the home screen (PWA). Bui
 - Tap the circle to finish a task: pop animation + mini confetti, then it moves to a collapsible "Done today" section. Tap again to un-finish.
 - Progress bar = done today ÷ (open + done today). Done tasks from earlier days are hidden, so the bar resets each morning. Done tasks older than 7 days are deleted automatically.
 - Everything done: big confetti and a "You're clear." message.
+- Pull down from the top to refresh (Home Screen app).
 - Light/dark toggle (sun/moon button). Starts in dark mode and remembers your choice.
 - Sync between iPhone and iPad: Google sign-in (Firebase Auth) + Firestore. Without sign-in, tasks are saved on the device only.
 
@@ -31,6 +32,7 @@ In Silver Dark, icons on the silver buttons are dark (`--on-accent`) so they sta
 - `app.js` — UI: render, add, complete, swipe/tap, edit sheet, undo, theme toggle, sync sheet, confetti.
 - `logic.js` — pure logic: what's shown today, progress math, cleanup. Unit-tested.
 - `store.js` — `LocalStore` (localStorage) and Firebase/`CloudStore` (Firestore). Same API: subscribe, put, remove.
+- `pull-refresh.js` — pull down to refresh, Home Screen mode only (no refresh button there). Same code as TintHQ's `src/pullRefresh.ts`, compiled to JS.
 - `firebase-config.js` — Firebase web config (public values). `null` = no sync.
 - `sw.js`, `manifest.webmanifest`, `icons/` — home-screen app support.
 - `tests/logic.test.js` (unit), `tests/smoke.cjs` (real-browser end-to-end at iPhone size).

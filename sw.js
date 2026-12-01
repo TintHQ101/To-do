@@ -1,6 +1,6 @@
 // Network-first: always try for the newest files, fall back to the cached copy when offline.
-const CACHE = 'todo-v1';
-const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'logic.js', 'store.js', 'firebase-config.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
+const CACHE = 'todo-v2';
+const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'logic.js', 'store.js', 'pull-refresh.js', 'firebase-config.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

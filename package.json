@@ -4,6 +4,6 @@
   "type": "module",
   "scripts": {
     "test": "node --test tests/logic.test.js",
-    "check": "node --check app.js && node --check logic.js && node --check store.js && node --check sw.js && node tests/smoke.cjs"
+    "check": "node --check app.js && node --check logic.js && node --check store.js && node --check sw.js && node --check pull-refresh.js && node tests/smoke.cjs"
   }
 }
