@@ -34,3 +34,4 @@
 - Owner adding the apps to iPad/iPhone Home Screen ("Open as Web App" on). Explained: Home Screen apps keep their own sign-in, separate from Safari; sign in once inside the icon.
 - Built **pull down to refresh** (Home Screen mode only; Safari has its own). Starts only when the screen is scrolled to the top; ignored in pop-ups/sheets, form fields and sideways swipes. Tested in a phone-size browser: small pull and sideways swipe do nothing, full pull reloads. Checks pass.
 - Next: owner says "go live", then re-adds the icon on iPad + iPhone and tries it.
+- Owner said "go live": pull down to refresh is live (2026-12-01).
